@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[928],{5885:function(e,n,s){Promise.resolve().then(s.bind(s,7428))},7428:function(e,n,s){"use strict";s.r(n);var c=s(7437);s(2265),n.default=()=>(0,c.jsx)("div",{children:(0,c.jsx)("h2",{className:"text-secondary",children:"Gallery"})})}},function(e){e.O(0,[971,23,744],function(){return e(e.s=5885)}),_N_E=e.O()}]);
